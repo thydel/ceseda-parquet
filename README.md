@@ -17,6 +17,20 @@ Only three working files are needed: `query.sh`, `ceseda-latest.parquet` and
 intermediate embedding file is required. Internet access is needed for installation
 and downloads, not for the search itself.
 
+## Openness and independence
+
+The search pipeline requires no proprietary software or online service at runtime.
+BGE-M3 model weights, llama.cpp and DuckDB are MIT-licensed. The Hugging Face CLI
+is Apache-2.0-licensed, and the AgentPublic dataset uses the Etalab Open Licence 2.0.
+
+BGE-M3 also provides training code, fine-tuning data and intermediate checkpoints.
+Although some synthetic training data was originally generated using GPT-3.5,
+new model weights can be produced by fine-tuning the published checkpoints using
+the publicly available data, without relying on any proprietary service.
+Exact reproduction of the original model is not guaranteed.
+
+Once the files have been downloaded, the entire search runs locally and offline.
+
 ## 1. Install the prerequisites
 
 ```bash
